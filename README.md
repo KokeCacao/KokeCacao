@@ -61,11 +61,11 @@ Here are some remnants of my past closed-source projects. Since I no longer have
 <!-- waka-box start -->
 #### <a href="https://gist.github.com/5db7183a9e07f1193716cb2b94e5d0e1" target="_blank">📊 Weekly development breakdown</a>
 ```text
-Python     🕓 27h18m █████████████████████████▋░ 95.2%
-HTML       🕓 41m    ▋░░░░░░░░░░░░░░░░░░░░░░░░░░  2.4%
-Other      🕓 26m    ▍░░░░░░░░░░░░░░░░░░░░░░░░░░  1.5%
-JSON       🕓 8m     ▏░░░░░░░░░░░░░░░░░░░░░░░░░░  0.5%
+Python     🕓 23h58m █████████████████████████▉░ 95.8%
+HTML       🕓 41m    ▊░░░░░░░░░░░░░░░░░░░░░░░░░░  2.8%
+Other      🕓 13m    ▏░░░░░░░░░░░░░░░░░░░░░░░░░░  0.9%
 Markdown   🕓 2m     ░░░░░░░░░░░░░░░░░░░░░░░░░░░  0.2%
+JSON       🕓 2m     ░░░░░░░░░░░░░░░░░░░░░░░░░░░  0.1%
 ```
 <!-- Powered by https://github.com/YouEclipse/waka-box-go . -->
 <!-- waka-box end -->
